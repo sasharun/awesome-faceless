@@ -276,6 +276,7 @@ Active GitHub projects that generate, edit, or clip faceless videos end-to-end (
 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: local open-source Opus Clip alternative (Ollama + Whisper) | ★620+, active |
 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Coding agents (Claude Code / Codex / Cursor) edit timelines & render checked MP4s | ★350+, MIT, active |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | Containerized trending topics → script → TTS → FFmpeg Shorts | ★120+ |
+| [jutsuhq/content-factory](https://github.com/jutsuhq/content-factory) | Mac app: script → AI frames, voiceover, word-by-word subtitles; MCP server | ★10+, MIT, Apple silicon |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | Ready-to-import n8n workflow templates for faceless YouTube | n8n |
 
 **Prompt & Agent Skill Libraries:**

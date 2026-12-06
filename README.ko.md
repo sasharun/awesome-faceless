@@ -90,7 +90,7 @@
 | [ChatGPT](https://chatgpt.com/) | 대본, 제목, 훅 및 구성 아이디어 생성 | Freemium | [Review](https://faceless.directory/directory/chatgpt) |
 | [Claude](https://claude.ai/) | 긴 해설 대본에서도 자연스럽고 AI 티가 덜 나는 문체 | Freemium | [Review](https://faceless.directory/directory/claude) |
 | [Gemini](https://gemini.google.com/) | 리서치, 멀티모달 영상 분석, 대본 초안 | Freemium | — |
-| [Grok](https://x.ai/) | 실시간 트렌드 기반 빠른 아이디어 도출 | Freemium | — |
+| [Grok](https://grok.com/) | 실시간 트렌드 기반 빠른 아이디어 도출 | Freemium | — |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | 인기 경쟁 영상의 타임스탬프 자막을 추출해 훅/구조 벤치마킹 | Freemium | — |
 | [NicheCue](https://facelessyoutubeniches.com/) | 얼굴 없는 유튜브용 무료 주제 라이브러리 및 대본 개요 | 무료 | — |
 | [Jasper](https://jasper.ai/) | 마케팅 중심 카피라이팅 | $49/월~ | [Review](https://faceless.directory/directory/jasper) |

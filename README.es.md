@@ -90,7 +90,7 @@ Publica tus primeros 5 videos manualmente antes de automatizar.
 | [ChatGPT](https://chatgpt.com/) | Guiones, títulos, ganchos e iteración rápida de ideas | Freemium | [Review](https://faceless.directory/directory/chatgpt) |
 | [Claude](https://claude.ai/) | Guiones largos con tono más natural y menos genérico | Freemium | [Review](https://faceless.directory/directory/claude) |
 | [Gemini](https://gemini.google.com/) | Investigación, análisis multimodal de videos y borradores | Freemium | — |
-| [Grok](https://x.ai/) | Ideación rápida con contexto de tendencias actuales | Freemium | — |
+| [Grok](https://grok.com/) | Ideación rápida con contexto de tendencias actuales | Freemium | — |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | Extrae transcripciones con marcas de tiempo de videos virales para estudiar su estructura | Freemium | — |
 | [NicheCue](https://facelessyoutubeniches.com/) | Biblioteca gratuita de temas y esquemas para canales faceless | Gratis | — |
 | [Jasper](https://jasper.ai/) | Copywriting orientado a marketing | Desde $49/mes | [Review](https://faceless.directory/directory/jasper) |

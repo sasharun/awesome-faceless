@@ -9,6 +9,10 @@ on:
     paths:
       - "README*.md"
 
+permissions:
+  contents: read
+  issues: write
+
 jobs:
   linkChecker:
     runs-on: ubuntu-latest
@@ -16,6 +20,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Check links with lychee
+        id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
@@ -29,3 +34,12 @@ jobs:
             --exclude "https://img.shields.io/"
             README.md README.zh-CN.md README.es.md README.ja.md README.ko.md
           fail: false
+
+      # 定时任务发现死链时，自动开 / 更新一个 issue，避免报告只躺在 Actions 日志里没人看
+      - name: Open issue with broken links (scheduled runs only)
+        if: steps.lychee.outputs.exit_code != 0 && github.event_name != 'pull_request'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Link Checker Report"
+          content-filepath: ./lychee/out.md
+          labels: report, automated issue

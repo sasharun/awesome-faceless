@@ -91,7 +91,7 @@
 | [ChatGPT](https://chatgpt.com/) | 台本・タイトル・構成案の高速生成 | Freemium | [Review](https://faceless.directory/directory/chatgpt) |
 | [Claude](https://claude.ai/) | 長尺解説台本でも自然な語り口を維持しやすい | Freemium | [Review](https://faceless.directory/directory/claude) |
 | [Gemini](https://gemini.google.com/) | リサーチ・動画マルチモーダル分析・台本下書き | Freemium | — |
-| [Grok](https://x.ai/) | 最新トレンドを反映した企画出し | Freemium | — |
+| [Grok](https://grok.com/) | 最新トレンドを反映した企画出し | Freemium | — |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | 伸びている競合動画のタイムスタンプ付き字幕を取得して構成研究 | Freemium | — |
 | [NicheCue](https://facelessyoutubeniches.com/) | 顔出しなしチャンネル向けの無料ネタ帳・構成アウトライン集 | 無料 | — |
 | [Jasper](https://jasper.ai/) | マーケティング寄りのコピーライティング | $49/月〜 | [Review](https://faceless.directory/directory/jasper) |

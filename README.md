@@ -93,7 +93,7 @@ Tools for niche discovery, competitor teardown, scripts, titles, and hooks.
 | [ChatGPT](https://chatgpt.com/) | Scripts, titles, hooks, outline iteration | Freemium | [Review](https://faceless.directory/directory/chatgpt) |
 | [Claude](https://claude.ai/) | Long-form narration scripts with less generic tone | Freemium | [Review](https://faceless.directory/directory/claude) |
 | [Gemini](https://gemini.google.com/) | Research, multimodal video review, script drafts | Freemium | — |
-| [Grok](https://x.ai/) | Fast ideation, real-time trend-aware drafts | Freemium | — |
+| [Grok](https://grok.com/) | Fast ideation, real-time trend-aware drafts | Freemium | — |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | Pull timestamped transcripts of top niche videos for hook/structure research | Freemium | — |
 | [NicheCue](https://facelessyoutubeniches.com/) | Free dated topic library & script outlines for faceless B-roll/TTS channels | Free | — |
 | [Jasper](https://jasper.ai/) | Marketing-oriented copy & brand voice | From $49/mo | [Review](https://faceless.directory/directory/jasper) |

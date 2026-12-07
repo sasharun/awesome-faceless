@@ -98,7 +98,7 @@
 | [ChatGPT](https://chatgpt.com/) | 英文脚本、标题、Hook 与大纲迭代主力 | Freemium | [Review](https://faceless.directory/directory/chatgpt) |
 | [Claude](https://claude.ai/) | 长视频解说脚本质感稳，去“AI 味”能力强 | Freemium | [Review](https://faceless.directory/directory/claude) |
 | [Gemini](https://gemini.google.com/) | 结合搜索与多模态能力做竞品视频拆解和脚本初稿 | Freemium | — |
-| [Grok](https://x.ai/) | 热点趋势追踪与快速起稿 | Freemium | — |
+| [Grok](https://grok.com/) | 热点趋势追踪与快速起稿 | Freemium | — |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | 一键抓取同赛道爆款 YouTube 带时间戳字幕，方便拆结构与 Hook | Freemium | — |
 | [NicheCue](https://facelessyoutubeniches.com/) | 免费不露脸 YouTube 选题库 + 脚本大纲，适合 B-roll/解说频道 | 免费 | — |
 | [Jasper](https://jasper.ai/) | 偏品牌营销口吻的英文文案工具 | $49/月起 | [Review](https://faceless.directory/directory/jasper) |

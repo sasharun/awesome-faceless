@@ -183,6 +183,7 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [Vizard](https://vizard.ai/) | AI clipping & repurposing for social channels | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | AI repurposing & trend-matched clips | Paid | — |
 | [Karaoke Captions](https://karaokecaptions.com/) | On-device word-by-word captions & SRT/VTT editor, no watermark | Freemium | — |
+| [Shortsy Safe-Zone Checker](https://shortsyflow.com/tools/shorts-safe-zone-checker) | Browser-local 9:16 safe-zone preview for Shorts, Reels & TikTok | Free | — |
 
 **Pro tip:** Start with CapCut or DaVinci Resolve; use **Clips Kitty** (local/free) or **Opus Clip** when repurposing long-form videos/streams into daily Shorts.
 

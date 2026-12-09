@@ -183,6 +183,7 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [Vizard](https://vizard.ai/) | AI clipping & repurposing for social channels | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | AI repurposing & trend-matched clips | Paid | — |
 | [Karaoke Captions](https://karaokecaptions.com/) | On-device word-by-word captions & SRT/VTT editor, no watermark | Freemium | — |
+| [Sekans](https://sekansmedia.com/) | Windows editor for long recordings: auto-removes silences, adds captions, keeps every cut editable on a timeline | Freemium (no watermark) | — |
 
 **Pro tip:** Start with CapCut or DaVinci Resolve; use **Clips Kitty** (local/free) or **Opus Clip** when repurposing long-form videos/streams into daily Shorts.
 

@@ -228,6 +228,7 @@ Always verify YouTube Content ID clearance before publishing monetized videos.
 | [n8n](https://n8n.io/) | Open-source / self-hostable workflow automation (best cost at scale) | Free OSS / Cloud | [Review](https://faceless.directory/directory/n8n) |
 | [Make](https://make.com/) | Visual scenario builder, cheaper than Zapier for high-step pipelines | Freemium / from $9/mo | [Review](https://faceless.directory/directory/make) |
 | [Zapier](https://zapier.com/) | Broadest SaaS app integrations, fastest no-code glue | Freemium / from $20/mo | [Review](https://faceless.directory/directory/zapier) |
+| [ReelsMakerAI](https://reelsmakerai.com/) | Topic or script → faceless Short that auto-posts as a scheduled series | Freemium / from $19/mo | — |
 | [Repurpose.io](https://repurpose.io/) | Cross-post video formats across YouTube, TikTok, IG & Facebook | Paid | [Review](https://faceless.directory/directory/repurpose) |
 | [Metricool](https://metricool.com/) | Multi-platform scheduling + analytics (YT / TikTok / IG) | Freemium | — |
 | [Buffer](https://buffer.com/) | Clean social scheduling for solo creators | Freemium | [Review](https://faceless.directory/directory/buffer) |

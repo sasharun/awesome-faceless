@@ -181,6 +181,7 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Open-source local Opus Clip alternative (Ollama + Whisper, $0 fees) | Free (AGPL-3.0) | — |
 | [Submagic](https://www.submagic.co/) | Dynamic hook-style captions & B-roll for Shorts | Paid | — |
 | [Vizard](https://vizard.ai/) | AI clipping & repurposing for social channels | Freemium | — |
+| [ClipX AI](https://clipx.io/) | Turns long videos and streams into short vertical clips with captions | Freemium — first export free, paid monthly plans | — |
 | [Munch](https://www.munchstudio.com/) | AI repurposing & trend-matched clips | Paid | — |
 | [Karaoke Captions](https://karaokecaptions.com/) | On-device word-by-word captions & SRT/VTT editor, no watermark | Freemium | — |
 

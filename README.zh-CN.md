@@ -4,7 +4,7 @@
 
 [![Stars](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=social)](https://github.com/sasharun/awesome-faceless)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)](https://github.com/sasharun/awesome-faceless)
+[![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)](https://github.com/sasharun/awesome-faceless)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
 > **100+ 精选 AI 工具与开源自动化流水线**，专为**不露脸自媒体（Faceless YouTube / TikTok / Shorts）**以及**国内抖音 / 视频号 / B 站 / AI 漫剧与解说创作者**整理。覆盖选题脚本、商业与开源本地配音（TTS）、2026 新一代文生/图生视频（可灵 / 即梦 Seedance / Veo / 通义万相 / 海螺 / Runway）、智能剪辑字幕、封面设计、自动化工作流，以及 **YouTube 2026–2027 最新变现红线**。
@@ -24,7 +24,7 @@
 
 - 按完整生产流程排序（`选题脚本 → 配音 → 视频生成 → 剪辑切片 → 封面 → 自动化`）
 - 兼顾**出海美金频道**与**国内直连工具栈**（含免费开源本地替代，可搭 ¥0 / 低成本 / 自动化三档方案）
-- 剔除已停服/破产项目（**Play.ht** 已于 2025 年 12 月停服、**LOVO AI** 已于 2026 年 5 月申请破产清算、**OpenAI Sora** 已于 2026 年 3 月停运）
+- 剔除已停服/破产项目（**Play.ht** 已于 2025 年 12 月停服、**LOVO AI** 已于 2026 年 5 月申请破产清算、**OpenAI Sora** App 已于 2026-04-26 关停、API 已于 2026-09-24 关停）
 - 对齐 2026 年底最新生态：**可灵 3/4、即梦 Seedance 2.0/2.5、通义万相 Wan 3.0、Veo 3.1、海螺 H3、Kokoro-82M / Qwen3-TTS / IndexTTS，以及 AI Agent 视频剪辑工作流**
 
 ---
@@ -64,8 +64,12 @@
    - YouTube **不禁止**不露脸频道，也**不禁止**用 AI 工具，但严打**套模板、批量生产、缺乏原创观点或叙事、换汤不换药**的流水线内容。
    - **过审底线**：审核员随机点开你 10 条视频，必须能看出原创脚本、节奏编排或独特观点，而不是同一个模板换关键词跑出来的“AI 垃圾”。
 3. **AI 合成内容主动披露**（[官方披露指南](https://support.google.com/youtube/answer/14328491)）：
-   - 涉及逼真的虚拟人物、未发生的现实事件或仿声时，在 YouTube Studio 勾选「经修改或合成的内容」。官方明确说明：**如实披露不会限流，也不影响 YPP 变现**。
+   - 视频里出现：让真人看起来说了/做了没说没做的事、篡改真实事件或地点的画面、生成看起来很真实但没发生的场景、或以 AI 音乐为主体时，上传时在 YouTube Studio 打开 **「AI use（AI 使用）」** 设置。判断标准是“逼真到会误导”：AI 配音 + 明显示意性的 B-roll 一般不用标。官方明确说明：**如实披露不会限流，也不影响 YPP 变现**。
    - **国内平台提示**：在抖音、视频号、B 站、小红书发布 AI 生成画面/漫剧时，同样需按各平台规定勾选「AI 生成内容」标识，避免限流或下架。
+4. **2027 年 2 月 1 日起的「活跃频道」新规**（[YouTube 官方公告](https://support.google.com/youtube/answer/12843009)）：
+   - 想留在 YPP，满足**任意一条**即可：近 365 天 1,000 小时有效观看、近 90 天 100 万次有效 Shorts 播放、或**每 90 天至少传 2 条长视频 / 5 条 Shorts**。掉线后有 90 天补救期。批量做完一波就断更的不露脸号，要保底更新频率。
+
+**一句话**：AI 工具随便用，**模板化、换皮式的同质内容**才是被取消变现的原因。每条视频至少有原创脚本 + 一个人的编辑视角。
 
 ---
 
@@ -163,7 +167,7 @@
 | [D-ID](https://d-id.com/) | 单张照片生成开口说话人物 | Freemium | [Review](https://faceless.directory/directory/d-id) |
 | [Lumen5](https://lumen5.com/) | 文章/脚本转品牌科普视频 | Freemium | [Review](https://faceless.directory/directory/lumen5) |
 
-> **实测提示**：OpenAI 已于 2026 年 3 月停运 Sora App 与 Sora 2 API。当前做系列化不露脸内容，建议以**即梦（先出定妆图再图生视频）+ 可灵 / 海螺 / Veo 补镜头**组合出片，可控度远高于纯文生盲抽。
+> **实测提示**：OpenAI 2026 年 3 月宣布关停 Sora：App/网页版 2026-04-26 关停，API 2026-09-24 关停（[OpenAI 官方说明](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)）。当前做系列化不露脸内容，建议以**即梦（先出定妆图再图生视频）+ 可灵 / 海螺 / Veo 补镜头**组合出片，可控度远高于纯文生盲抽。
 
 ---
 
@@ -179,7 +183,7 @@
 | [VEED](https://veed.io/) | 浏览器在线剪辑 + AI 字幕降噪 | Freemium | [Review](https://faceless.directory/directory/veed) |
 | [Kapwing](https://kapwing.com/) | 协作型在线剪辑与字幕 | Freemium | [Review](https://faceless.directory/directory/kapwing) |
 | [Opus Clip](https://opus.pro/) | 长视频一键切高传播短视频，带爆款评分 | Freemium / $15/月起 | [Review](https://faceless.directory/directory/opus-clip) |
-| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | **开源本地版 Opus Clip 替代**（Ollama + Whisper，零月费） | 免费（AGPL-3.0） | — |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | **开源本地版 Opus Clip 替代**（Ollama + Whisper，零月费） | 免费（Apache-2.0） | — |
 | [Submagic](https://www.submagic.co/) | 英文 Shorts 动态卡点字幕与 B-roll | 付费 | — |
 | [Vizard](https://vizard.ai/) | 长转短 AI 切片工具 | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | 结合热点趋势的 AI 二创切片 | 付费 | — |
@@ -264,15 +268,15 @@
 
 | 开源项目 | 解决什么问题 | 亮点 |
 |---|---|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题/关键词，全自动生成脚本、配音、素材、字幕与高清短视频 | ★145k+，中英双语，持续活跃 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题/关键词，全自动生成脚本、配音、素材、字幕与高清短视频 | ★148k+，中英双语，持续活跃 |
 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Python 自动化 YouTube Shorts 与社媒视频工作流 | ★32k+ |
 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | 一站式 AI 影视解说 + 自动化剪辑工具 | ★11k+ |
-| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | AI Agent Skill（支持 Claude Code / Codex），脚本直出火柴人动画视频 | ★7.5k+，持续活跃 |
+| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | AI Agent Skill（支持 Claude Code / Codex），脚本直出火柴人动画视频 | ★11k+，持续活跃 |
 | [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content) | 长短不露脸 YouTube 频道自动化实战蓝图 | ★3.3k+ |
 | [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | 本地开源 AI 短剧 & 漫剧一站式平台，支持接入 Seedance 2，数据不出本机 | ★2.5k+，持续活跃 |
-| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | 基于 MCP 协议的短视频生成器（Kokoro TTS + Whisper + Remotion） | ★1.5k+ |
-| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**：本地开源免费 Opus Clip 替代（Ollama + Whisper） | ★620+，持续活跃 |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 让编程 Agent（Claude Code / Codex / Cursor）直接剪辑时间线并渲染 MP4 | ★350+，MIT，持续活跃 |
+| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | 基于 MCP 协议的短视频生成器（Kokoro TTS + Whisper + Remotion） | ★1.5k+，**已归档**（只读，可 fork） |
+| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**：本地开源免费 Opus Clip 替代（Ollama + Whisper） | ★850+，持续活跃 |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 让编程 Agent（Claude Code / Codex / Cursor）直接剪辑时间线并渲染 MP4 | ★570+，MIT，持续活跃 |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | 容器化热点 → 脚本 → TTS → FFmpeg 短视频生成 | ★120+ |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | 开箱即用的 n8n 不露脸 YouTube 工作流模板 | n8n |
 
@@ -342,3 +346,5 @@ Public domain (CC0 1.0).
 **由 [Faceless Directory](https://faceless.directory) 维护** — 不露脸自媒体创作者的工具栈与实战指南。
 
 [![Star History Chart](https://api.star-history.com/svg?repos=sasharun/awesome-faceless&type=Date)](https://star-history.com/#sasharun/awesome-faceless&Date)
+
+<sub>由 [@sasharun](https://github.com/sasharun) 维护。需要给频道品牌或公司做一个快、能被 Google 收录的网站？可以找 [Modalcube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-faceless)。</sub>

@@ -4,7 +4,7 @@
 
 [![Stars](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=social)](https://github.com/sasharun/awesome-faceless)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)](https://github.com/sasharun/awesome-faceless)
+[![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)](https://github.com/sasharun/awesome-faceless)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
 > **얼굴 없는 유튜브(Faceless YouTube), 유튜브 쇼츠(Shorts), 틱톡 자동화** 크리에이터를 위한 **검증된 AI 도구 & 오픈소스 파이프라인 100선**. 대본 작성, 상용/무료 로컬 AI 더빙(TTS), 차세대 영상 생성(Kling / Seedance / Veo / Wan / Hailuo / Runway), 편집·자막·클리핑, 자동화, SEO, 그리고 **2026–2027 유튜브 수익 창출(YPP) 최신 정책**까지 한눈에 정리했습니다.
@@ -24,7 +24,7 @@
 
 - 작업 단계별 정리 (`리서치 → 대본 → 음성 → 영상 → 편집 → 배포/분석`)
 - 정직한 가격 표기 + **월 0원 오픈소스 로컬 대안** 포함 (`$0` / `$30–60` / 프로 자동화 스택)
-- 종료·파산 서비스 정리 완료 (**Play.ht** 2025년 12월 서비스 종료, **LOVO AI** 2026년 5월 Chapter 7 파산 신청, **OpenAI Sora** 2026년 3월 종료)
+- 종료·파산 서비스 정리 완료 (**Play.ht** 2025년 12월 서비스 종료, **LOVO AI** 2026년 5월 Chapter 7 파산 신청, **OpenAI Sora** 앱 2026년 4월 26일·API 2026년 9월 24일 종료)
 - 2026년 하반기 최신 생태계 반영: **Kling 3/4, Seedance 2.5, Wan 3.0, Veo 3.1, MiniMax H3, Kokoro-82M / Qwen3-TTS, AI 에이전트 영상 편집 파이프라인**
 
 ---
@@ -151,7 +151,7 @@
 | [D-ID](https://d-id.com/) | 사진 1장으로 말하는 아바타 제작 | Freemium | [Review](https://faceless.directory/directory/d-id) |
 | [Lumen5](https://lumen5.com/) | 블로그 글 기반 브랜드 설명 영상 | Freemium | [Review](https://faceless.directory/directory/lumen5) |
 
-> **참고:** OpenAI의 **Sora** 앱 및 Sora 2 API는 2026년 3월 서비스가 종료되었습니다.
+> **참고:** OpenAI는 2026년 3월 **Sora** 종료를 발표했으며, 앱/웹은 2026년 4월 26일, API는 2026년 9월 24일에 종료되었습니다 ([OpenAI Help](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)).
 
 ---
 
@@ -167,7 +167,7 @@
 | [VEED](https://veed.io/) | 웹 기반 영상 편집 + AI 자막 | Freemium | [Review](https://faceless.directory/directory/veed) |
 | [Kapwing](https://kapwing.com/) | 협업용 온라인 편집 및 자막 | Freemium | [Review](https://faceless.directory/directory/kapwing) |
 | [Opus Clip](https://opus.pro/) | 긴 영상을 바이럴 점수 기반 쇼츠로 자동 편집 | Freemium / $15/월~ | [Review](https://faceless.directory/directory/opus-clip) |
-| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | **오픈소스 로컬 무료 Opus Clip 대안** (Ollama + Whisper) | 무료 (AGPL-3.0) | — |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | **오픈소스 로컬 무료 Opus Clip 대안** (Ollama + Whisper) | 무료 (Apache-2.0) | — |
 | [Submagic](https://www.submagic.co/) | 쇼츠용 다이내믹 자막 & 자동 B-roll | 유료 | — |
 | [Vizard](https://vizard.ai/) | SNS용 AI 클리핑·리퍼포징 | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | 트렌드 연동 AI 쇼츠 추출 | 유료 | — |
@@ -245,15 +245,15 @@
 
 | 프로젝트 | 기능 | 특징 |
 |---|---|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 키워드 입력 → 대본·음성·영상·자막까지 HD 쇼츠 원클릭 생성 | ★145k+, 활발 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 키워드 입력 → 대본·음성·영상·자막까지 HD 쇼츠 원클릭 생성 | ★148k+, 활발 |
 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | 파이썬 기반 유튜브 쇼츠 자동화 파이프라인 | ★32k+ |
 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | 올인원 AI 영화/영상 리뷰 및 자동 편집 | ★11k+ |
-| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 대본을 스틱맨 애니메이션 영상으로 변환하는 AI Agent Skill | ★7.5k+, 활발 |
+| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 대본을 스틱맨 애니메이션 영상으로 변환하는 AI Agent Skill | ★11k+, 활발 |
 | [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content) | 숏폼·롱폼 얼굴 없는 유튜브 자동화 청사진 | ★3.3k+, 활발 |
 | [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | 로컬 오픈소스 AI 숏드라마·웹툰 영상 스튜디오 (Seedance 2 지원) | ★2.5k+, 활발 |
 | [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | MCP 기반 쇼츠 생성기 (Kokoro + Whisper + Remotion) | ★1.5k+ |
-| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: 로컬 무료 오픈소스 Opus Clip 대안 | ★620+, 활발 |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 코딩 에이전트가 타임라인 편집부터 MP4 렌더링까지 수행 | ★350+, MIT, 활발 |
+| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: 로컬 무료 오픈소스 Opus Clip 대안 | ★850+, 활발 |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 코딩 에이전트가 타임라인 편집부터 MP4 렌더링까지 수행 | ★570+, MIT, 활발 |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | 트렌드 수집 → 대본 → TTS → FFmpeg 쇼츠 (Docker) | ★120+ |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | 페이슬리스 유튜브용 n8n 워크플로 템플릿 | n8n |
 

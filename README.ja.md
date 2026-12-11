@@ -4,7 +4,7 @@
 
 [![Stars](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=social)](https://github.com/sasharun/awesome-faceless)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)](https://github.com/sasharun/awesome-faceless)
+[![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)](https://github.com/sasharun/awesome-faceless)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
 > **顔出しなし YouTube（解説チャンネル・AI ショート動画・TikTok）** 運営のための **厳選 AI ツール & オープンソース自動化パイプライン 100選**。台本作成、商用・ローカル無料 TTS 読み上げ、次世代動画生成（Kling / Seedance / Veo / Wan / Hailuo / Runway）、編集・切り抜き・字幕、自動化、SEO、そして **2026–2027 年の YouTube 収益化（YPP）新ポリシー** まで網羅しています。
@@ -24,7 +24,7 @@
 
 - 実作業の順番で整理（`リサーチ → 台本 → 音声 → 映像 → 編集 → 投稿・分析`）
 - 料金の明記＋**無料で使えるオープンソース代替**（月 `$0` / `$30–60` / プロ自動化構成に対応）
-- 終了・破綻サービスを除外済み（**Play.ht** は Meta の PlayAI 買収後に 2025 年 12 月終了、**LOVO AI** は 2026 年 5 月に Chapter 7 破産申請、**OpenAI Sora** は 2026 年 3 月提供終了）
+- 終了・破綻サービスを除外済み（**Play.ht** は Meta の PlayAI 買収後に 2025 年 12 月終了、**LOVO AI** は 2026 年 5 月に Chapter 7 破産申請、**OpenAI Sora** はアプリが 2026 年 4 月 26 日、API が 2026 年 9 月 24 日に終了）
 - 2026 年末時点の最新環境を反映：**Kling 3/4、Seedance 2.5、Wan 3.0、Veo 3.1、MiniMax H3、Kokoro-82M / Qwen3-TTS、AI エージェント動画編集**
 
 ---
@@ -153,7 +153,7 @@
 | [D-ID](https://d-id.com/) | 静止画から喋るアバターを生成 | Freemium | [Review](https://faceless.directory/directory/d-id) |
 | [Lumen5](https://lumen5.com/) | 記事ベースの説明動画作成 | Freemium | [Review](https://faceless.directory/directory/lumen5) |
 
-> **注記：** OpenAI の **Sora**（アプリおよび Sora 2 API）は 2026 年 3 月に終了しています。
+> **注記：** OpenAI は 2026 年 3 月に **Sora** の終了を発表し、アプリ/Web 版は 2026 年 4 月 26 日、API は 2026 年 9 月 24 日に終了しました（[OpenAI Help](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)）。
 
 ---
 
@@ -169,7 +169,7 @@
 | [VEED](https://veed.io/) | ブラウザ完結の動画編集・AI 字幕 | Freemium | [Review](https://faceless.directory/directory/veed) |
 | [Kapwing](https://kapwing.com/) | 共同編集対応オンライン動画エディタ | Freemium | [Review](https://faceless.directory/directory/kapwing) |
 | [Opus Clip](https://opus.pro/) | 長尺動画からバズりやすいショートを自動抽出 | Freemium / $15/月〜 | [Review](https://faceless.directory/directory/opus-clip) |
-| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | **ローカル無料のオープンソース Opus Clip 代替**（Ollama + Whisper） | 無料 (AGPL-3.0) | — |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | **ローカル無料のオープンソース Opus Clip 代替**（Ollama + Whisper） | 無料 (Apache-2.0) | — |
 | [Submagic](https://www.submagic.co/) | ショート動画向け強調字幕・B-roll 自動挿入 | 有料 | — |
 | [Vizard](https://vizard.ai/) | 長尺→SNS 短尺の AI 自動切り抜き | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | トレンド分析連携の AI 切り抜き | 有料 | — |
@@ -247,15 +247,15 @@
 
 | プロジェクト | 概要 | 特徴 |
 |---|---|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | テーマ入力から台本・音声・映像・字幕付き HD ショートを一括生成 | ★145k+、活発 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | テーマ入力から台本・音声・映像・字幕付き HD ショートを一括生成 | ★148k+、活発 |
 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Python 製の自動ショート動画生成パイプライン | ★32k+ |
 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | AI 映画・動画解説の自動台本＆自動編集ツール | ★11k+ |
-| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 台本から棒人間アニメ動画を生成する AI Agent Skill（Claude Code / Codex） | ★7.5k+、活発 |
+| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | 台本から棒人間アニメ動画を生成する AI Agent Skill（Claude Code / Codex） | ★11k+、活発 |
 | [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content) | 長尺＆ショート顔出しなし動画の自動化設計集 | ★3.3k+、活発 |
 | [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | ローカル完結の AI ショートドラマ・漫画動画スタジオ（Seedance 2 対応） | ★2.5k+、活発 |
 | [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | MCP 駆動ショート動画生成（Kokoro + Whisper + Remotion） | ★1.5k+ |
-| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**：無料オープンソースのローカル Opus Clip 代替 | ★620+、活発 |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | コーディングエージェントがタイムライン編集から MP4 出力まで実行 | ★350+、MIT、活発 |
+| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**：無料オープンソースのローカル Opus Clip 代替 | ★850+、活発 |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | コーディングエージェントがタイムライン編集から MP4 出力まで実行 | ★570+、MIT、活発 |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | トレンド取得 → 台本 → TTS → FFmpeg 出力（Docker 対応） | ★120+ |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | 顔出しなし YouTube 向け n8n テンプレート集 | n8n |
 

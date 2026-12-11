@@ -4,7 +4,7 @@
 
 [![Stars](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=social)](https://github.com/sasharun/awesome-faceless)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)](https://github.com/sasharun/awesome-faceless)
+[![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)](https://github.com/sasharun/awesome-faceless)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
 > **Más de 100 herramientas de IA y pipelines open source** curados para crear **canales de YouTube sin rostro (automatización de YouTube)**, TikTok y Shorts: guiones, voces/TTS comerciales y locales gratis, generación de video (Kling / Seedance / Veo / Wan / Hailuo / Runway), edición, automatización, SEO y las **políticas de monetización YPP 2026–2027**.
@@ -24,7 +24,7 @@ Muchas listas de herramientas IA mezclan servicios cerrados con enlaces de afili
 
 - Ordenada por etapa real del proceso (`investigación → guion → voz → video → edición → distribución`)
 - Precios transparentes + **alternativas open source gratis** para empezar con `$0`, `$30–60/mes` o escala pro
-- Herramientas cerradas eliminadas (**Play.ht** cerró en dic. 2025 tras la adquisición de PlayAI por Meta; **LOVO AI** se declaró en bancarrota Capítulo 7 en mayo 2026; **OpenAI Sora** fue descontinuado en marzo 2026)
+- Herramientas cerradas eliminadas (**Play.ht** cerró en dic. 2025 tras la adquisición de PlayAI por Meta; **LOVO AI** se declaró en bancarrota Capítulo 7 en mayo 2026; **OpenAI Sora** cerró su app el 26 abr. 2026 y su API el 24 sep. 2026)
 - Actualizada a finales de 2026: **Kling 3/4, Seedance 2.5, Wan 3.0, Veo 3.1, MiniMax H3, Kokoro-82M / Qwen3-TTS y pipelines con agentes**
 
 ---
@@ -151,7 +151,7 @@ Publica tus primeros 5 videos manualmente antes de automatizar.
 | [D-ID](https://d-id.com/) | Convierte una foto en presentador animado | Freemium | [Review](https://faceless.directory/directory/d-id) |
 | [Lumen5](https://lumen5.com/) | Artículos de blog a video explicativo | Freemium | [Review](https://faceless.directory/directory/lumen5) |
 
-> **Nota:** OpenAI descontinuó la app y API de **Sora** en marzo de 2026.
+> **Nota:** OpenAI anunció el cierre de **Sora** en marzo de 2026: la app/web cerró el 26 abr. 2026 y la API el 24 sep. 2026 ([OpenAI Help](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)).
 
 ---
 
@@ -167,7 +167,7 @@ Publica tus primeros 5 videos manualmente antes de automatizar.
 | [VEED](https://veed.io/) | Editor en navegador con subtítulos IA | Freemium | [Review](https://faceless.directory/directory/veed) |
 | [Kapwing](https://kapwing.com/) | Editor colaborativo online y subtitulado | Freemium | [Review](https://faceless.directory/directory/kapwing) |
 | [Opus Clip](https://opus.pro/) | Corta videos largos en Shorts con puntuación de viralidad | Freemium / desde $15/mes | [Review](https://faceless.directory/directory/opus-clip) |
-| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Alternativa local open source a Opus Clip (Ollama + Whisper, $0) | Gratis (AGPL-3.0) | — |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Alternativa local open source a Opus Clip (Ollama + Whisper, $0) | Gratis (Apache-2.0) | — |
 | [Submagic](https://www.submagic.co/) | Subtítulos dinámicos y B-roll para Shorts/Reels | Pago | — |
 | [Vizard](https://vizard.ai/) | Recorte y reutilización automática de videos largos | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | Clips automáticos alineados con tendencias | Pago | — |
@@ -245,15 +245,15 @@ Publica tus primeros 5 videos manualmente antes de automatizar.
 
 | Proyecto | Qué hace | Destacado |
 |---|---|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Tema → guion, voz, metraje, subtítulos y video HD | ★145k+, activo |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Tema → guion, voz, metraje, subtítulos y video HD | ★148k+, activo |
 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automatización de Shorts y contenido social en Python | ★32k+ |
 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | Comentario de películas/videos y edición automática con IA | ★11k+ |
-| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | Skill de Agente IA (Claude Code / Codex) para videos animados estilo stickman | ★7.5k+, activo |
+| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | Skill de Agente IA (Claude Code / Codex) para videos animados estilo stickman | ★11k+, activo |
 | [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content) | Guías y flujos para automatizar videos cortos y largos sin rostro | ★3.3k+, activo |
 | [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | Estudio local open source de minidramas y cómics animados (soporta Seedance 2) | ★2.5k+, activo |
 | [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | Generador de videos cortos vía MCP (Kokoro + Whisper + Remotion) | ★1.5k+ |
-| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: alternativa local gratis a Opus Clip (Ollama + Whisper) | ★620+, activo |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Agentes de código editan líneas de tiempo y renderizan MP4 verificados | ★350+, MIT, activo |
+| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: alternativa local gratis a Opus Clip (Ollama + Whisper) | ★850+, activo |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Agentes de código editan líneas de tiempo y renderizan MP4 verificados | ★570+, MIT, activo |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | Tendencias → guion → TTS → FFmpeg Shorts en Docker | ★120+ |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | Plantillas n8n listas para canales faceless | n8n |
 

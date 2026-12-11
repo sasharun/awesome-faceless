@@ -4,7 +4,7 @@
 
 [![Stars](https://img.shields.io/github/stars/sasharun/awesome-faceless?style=social)](https://github.com/sasharun/awesome-faceless)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)](https://github.com/sasharun/awesome-faceless)
+[![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)](https://github.com/sasharun/awesome-faceless)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
 > **100+ curated AI tools & open-source pipelines** for **faceless YouTube**, TikTok, and Shorts creators — scripting, TTS & local open-source voices, next-gen text-to-video (Kling / Seedance / Veo / Wan / Hailuo / Runway), editing, automation, SEO, and **2026–2027 YPP monetization rules**.
@@ -24,7 +24,7 @@ Most "AI tool dumps" mix dead startups with affiliate spam. This list is **activ
 
 - Sorted by job-to-be-done (`research → script → voice → video → edit → distribute`)
 - Honest pricing + **open-source / self-hosted alternatives** so you can build a `$0`, `$30–60`, or pro stack
-- Dead tools pruned (e.g. **Play.ht** shut down Dec 2025 after Meta's PlayAI acquisition; **LOVO AI** filed Chapter 7 bankruptcy May 2026; **OpenAI Sora** was discontinued Mar 2026)
+- Dead tools pruned (e.g. **Play.ht** shut down Dec 2025 after Meta's PlayAI acquisition; **LOVO AI** filed Chapter 7 bankruptcy May 2026; **OpenAI Sora** app closed Apr 26, 2026 and its API on Sep 24, 2026)
 - Kept current for late 2026: **Kling 3/4, Seedance 2.5, Wan 3.0, Veo 3.1, MiniMax H3, Kokoro-82M / Qwen3-TTS, and Coding-Agent video pipelines**
 
 ---
@@ -47,6 +47,7 @@ Most "AI tool dumps" mix dead startups with affiliate spam. This list is **activ
 - [🛠️ Open-Source Pipelines & Agent Skills](#️-open-source-pipelines--agent-skills)
 - [📚 Guides & Tutorials](#-guides--tutorials)
 - [🎯 Channel Ideas & CPM Benchmarks](#-channel-ideas--cpm-benchmarks)
+- [❓ FAQ](#-faq)
 - [🔗 Communities](#-communities)
 - [🤝 Contributing](#-contributing)
 
@@ -63,8 +64,12 @@ Before you spend on automation tools, check YouTube's official rules so your cha
 2. **"Inauthentic Content" Policy (Renamed from Repetitious Content)** ([Official YPP Policy](https://support.google.com/youtube/answer/1311392)):
    - Faceless channels and AI tools are **explicitly allowed** — YouTube bans *mass-produced, templated, interchangeable videos with no original perspective, script, or narrative*.
    - **Rule of thumb:** If a reviewer opens 10 of your uploads and sees one generic template with nouns swapped, you fail YPP review. Invest in original scripts, pacing, visual storytelling, and clear human editorial direction.
-3. **Mandatory Synthetic Media Disclosure** ([Official Disclosure Guide](https://support.google.com/youtube/answer/14328491)):
-   - Check the "altered or synthetic content" label in YouTube Studio whenever visuals/audio depict realistic people, places, or events that did not happen. Disclosure does **not** hurt reach or YPP eligibility.
+3. **Mandatory AI Disclosure** ([Official Disclosure Guide](https://support.google.com/youtube/answer/14328491)):
+   - Turn on the **"AI use"** setting in YouTube Studio when your upload makes a real person appear to say/do something they didn't, alters footage of a real event or place, generates a realistic scene that never happened, or uses AI music as the main focus. AI voiceover over obviously illustrative B-roll usually doesn't need it — realism is the test. Disclosure does **not** hurt reach or YPP eligibility.
+4. **New "Active Channel" Rule from Feb 1, 2027** ([Official YouTube Help](https://support.google.com/youtube/answer/12843009)):
+   - To stay active in YPP you need **any one of**: 1,000 qualified watch hours (past 365 days), 1M qualified Shorts views (past 90 days), or **2 long-form videos / 5 Shorts uploaded every 90 days**. Drop below and you get a 90-day window to recover. Faceless channels that batch-produce and then go quiet should keep a minimum upload cadence.
+
+**TL;DR for faceless creators:** AI tools are fine; *templated sameness* is not. One original script + one human editorial angle per video is what keeps you monetized.
 
 ---
 
@@ -160,7 +165,7 @@ Text/image-to-video models, character-consistent studios, avatars, and script-to
 | [D-ID](https://d-id.com/) | Photo → talking presenter avatar | Freemium | [Review](https://faceless.directory/directory/d-id) |
 | [Lumen5](https://lumen5.com/) | Blog-to-video for branded explainers | Freemium | [Review](https://faceless.directory/directory/lumen5) |
 
-> **Note:** OpenAI discontinued the Sora consumer app and Sora 2 API in March 2026. For high-motion B-roll and character consistency today, combine **Kling**, **Seedance (Dreamina)**, **Veo**, **Wan**, **Hailuo**, or **Runway**.
+> **Note:** OpenAI announced Sora's shutdown in March 2026; the Sora web/app closed on **Apr 26, 2026** and the Sora API on **Sep 24, 2026** ([OpenAI Help](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)). For high-motion B-roll and character consistency today, combine **Kling**, **Seedance (Dreamina)**, **Veo**, **Wan**, **Hailuo**, or **Runway**.
 
 ---
 
@@ -178,7 +183,7 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [VEED](https://veed.io/) | Browser editor + AI subtitles & clean audio | Freemium | [Review](https://faceless.directory/directory/veed) |
 | [Kapwing](https://kapwing.com/) | Collaborative online editor & subtitling | Freemium | [Review](https://faceless.directory/directory/kapwing) |
 | [Opus Clip](https://opus.pro/) | Long video → viral Shorts with virality scoring | Freemium / from $15/mo | [Review](https://faceless.directory/directory/opus-clip) |
-| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Open-source local Opus Clip alternative (Ollama + Whisper, $0 fees) | Free (AGPL-3.0) | — |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | Open-source local Opus Clip alternative (Ollama + Whisper, $0 fees) | Free (Apache-2.0) | — |
 | [Submagic](https://www.submagic.co/) | Dynamic hook-style captions & B-roll for Shorts | Paid | — |
 | [Vizard](https://vizard.ai/) | AI clipping & repurposing for social channels | Freemium | — |
 | [Munch](https://www.munchstudio.com/) | AI repurposing & trend-matched clips | Paid | — |
@@ -266,17 +271,17 @@ Active GitHub projects that generate, edit, or clip faceless videos end-to-end (
 
 | Project | What It Does | Highlights |
 |---|---|---|
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Topic/keyword → script, voice, stock/AI visuals, subtitles & HD short video | ★145k+, bilingual EN/ZH, active |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Topic/keyword → script, voice, stock/AI visuals, subtitles & HD short video | ★148k+, bilingual EN/ZH, active |
 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automated YouTube Shorts & social content workflows in Python | ★32k+ |
 | [linyqh/NarratoAI](https://github.com/linyqh/NarratoAI) | All-in-one AI movie/video commentary & auto-editing pipeline | ★11k+ |
-| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | AI Agent Skill (Claude Code / Codex) turning scripts into animated stickman videos | ★7.5k+, active |
+| [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) | AI Agent Skill (Claude Code / Codex) turning scripts into animated stickman videos | ★11k+, active |
 | [cporter202/automate-faceless-content](https://github.com/cporter202/automate-faceless-content) | End-to-end automation blueprints for short-form & long-form faceless YouTube | ★3.3k+, active |
 | [xuanyustudio/LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | Local open-source AI short drama & motion comic studio (supports Seedance 2) | ★2.5k+, active |
-| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | MCP-driven short video generator (Kokoro TTS + Whisper + Remotion) | ★1.5k+ |
-| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: local open-source Opus Clip alternative (Ollama + Whisper) | ★620+, active |
-| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Coding agents (Claude Code / Codex / Cursor) edit timelines & render checked MP4s | ★350+, MIT, active |
+| [gyoridavid/short-video-maker](https://github.com/gyoridavid/short-video-maker) | MCP-driven short video generator (Kokoro TTS + Whisper + Remotion) | ★1.5k+, **archived** (read-only, still forkable) |
+| [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: local open-source Opus Clip alternative (Ollama + Whisper) | ★850+, active |
+| [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Coding agents (Claude Code / Codex / Cursor) edit timelines & render checked MP4s | ★570+, MIT, active |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | Containerized trending topics → script → TTS → FFmpeg Shorts | ★120+ |
-| [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | Ready-to-import n8n workflow templates for faceless YouTube | n8n |
+| [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | Ready-to-import n8n workflow templates for faceless YouTube | n8n, not updated since 2025 — check node versions |
 
 **Prompt & Agent Skill Libraries:**
 - [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) — Curated Seedance 2.0/2.5 prompts and video workflows
@@ -331,6 +336,22 @@ Deep-dive playbooks hosted on [faceless.directory](https://faceless.directory):
 
 ---
 
+## ❓ FAQ
+
+**Can a faceless channel get monetized in 2026–2027?**
+Yes. YouTube's [monetization policy](https://support.google.com/youtube/answer/1311392) targets *inauthentic* (mass-produced, repetitive) content, not the absence of a face. Original scripts, a clear point of view and real editing are what reviewers look for.
+
+**Do I have to label AI voiceovers?**
+Only when the result looks or sounds *realistic* in a misleading way (a real person saying something they didn't, a fake real-world event, a realistic scene that never happened, AI music as the main focus). See YouTube's [AI disclosure guide](https://support.google.com/youtube/answer/14328491).
+
+**What's the cheapest stack that still looks good?**
+The "Zero budget" row in [Quick Start Stacks](#-quick-start-stacks): a free LLM for scripts, Kokoro-82M (local) for voice, CapCut or DaVinci Resolve for editing, Canva for thumbnails. Upgrade voice first, video models last.
+
+**Which tools on older lists are dead?**
+Play.ht (closed Dec 31, 2025), LOVO (Chapter 7 filing, May 2026) and OpenAI Sora (app closed Apr 2026, API Sep 2026). Anything still recommending them is out of date.
+
+---
+
 ## 🔗 Communities
 
 - [r/NewTubers](https://reddit.com/r/NewTubers) — Early-stage YouTube growth & feedback
@@ -362,5 +383,7 @@ Public domain (CC0 1.0).
 ---
 
 **Maintained for [Faceless Directory](https://faceless.directory)** — tools, stacks, and playbooks for faceless creators.
+
+<sub>Made by [@sasharun](https://github.com/sasharun). Need a fast, SEO-ready website for your channel brand or business? I build them at [Modalcube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-faceless).</sub>
 
 [![Star History Chart](https://api.star-history.com/svg?repos=sasharun/awesome-faceless&type=Date)](https://star-history.com/#sasharun/awesome-faceless&Date)

@@ -1,4 +1,5 @@
-# Awesome Faceless Content Creation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+| [FreeAIGenerator.ai](https://freeaigenerator.ai/) | Browser-based image generation with no signup, plus local MP4 trimming | Free / Freemium | — |# Awesome Faceless Content Creation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 🌐 **English** | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
@@ -204,6 +205,7 @@ CTR lives or dies on a clear focal point and 2–4 readable words.
 | [Adobe Firefly](https://firefly.adobe.com/) | Commercially safe generative fill in Adobe stack | Freemium | [Review](https://faceless.directory/directory/firefly) |
 | [Photoshop](https://www.adobe.com/products/photoshop.html) | Final color pop, cutouts & pro polish | Paid | [Review](https://faceless.directory/directory/photoshop) |
 | [Feed Thumbnail](https://feedthumbnail.com/youtube-thumbnail-size) | Free browser preview of how your thumbnail looks in real YouTube feeds | Free | — |
+| [FreeAIGenerator.ai](https://freeaigenerator.ai/) | Browser-based image generation with no signup, plus local MP4 trimming | Free / Freemium | — |
 
 ---
 

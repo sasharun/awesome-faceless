@@ -1,5 +1,4 @@
-
-| [FreeAIGenerator.ai](https://freeaigenerator.ai/) | Browser-based image generation with no signup, plus local MP4 trimming | Free / Freemium | — |# Awesome Faceless Content Creation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Faceless Content Creation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)Creation [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 🌐 **English** | [简体中文](README.zh-CN.md) | [Español](README.es.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 

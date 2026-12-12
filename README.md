@@ -134,6 +134,7 @@ Narration quality is the #1 retention lever for faceless channels.
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Multilingual streaming TTS (10 languages) with 3-second zero-shot voice cloning | Apache-2.0 |
 | [IndexTTS](https://github.com/index-tts/index-tts) | Industrial-grade controllable zero-shot TTS (★25k+, strong Chinese & English) | Open source |
 | [CosyVoice](https://github.com/QwenAudio/CosyVoice) | Multilingual expressive voice generation & cloning with emotion control (★24k+) | Apache-2.0 |
+| [AudioSmith](https://github.com/hehehai/AudioSmith) | Native macOS offline TTS & voice cloning desktop app for Apple Silicon ([site](https://actnow.dev/audiosmith)) | AGPL-3.0 |
 
 > **Deprecated tools removed:** **Play.ht** permanently shut down on Dec 31, 2025 after Meta acquired PlayAI; **LOVO AI** filed Chapter 7 bankruptcy in May 2026. Migrate existing workflows to ElevenLabs, Fish Audio, MiniMax Audio, or Kokoro-82M / Qwen3-TTS.
 

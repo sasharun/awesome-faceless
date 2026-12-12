@@ -208,6 +208,7 @@
 | [Adobe Firefly](https://firefly.adobe.com/) | 商业版权安全扩图与局部重绘 | Freemium | [Review](https://faceless.directory/directory/firefly) |
 | [Photoshop](https://www.adobe.com/products/photoshop.html) | 专业抠图、调色与最终精修 | 付费 | [Review](https://faceless.directory/directory/photoshop) |
 | [Feed Thumbnail](https://feedthumbnail.com/youtube-thumbnail-size) | 免费浏览器预览封面在真实 YouTube 推荐流里的视觉对比效果 | 免费 | — |
+| [FrameSprite](https://cn.framesprite.com/) | AI 2D 序列帧动画与透明精灵图集生成 + 免费切图打包与瓦片地图工具 | Freemium | — |
 
 ---
 

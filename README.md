@@ -212,6 +212,7 @@ CTR lives or dies on a clear focal point and 2–4 readable words.
 | [Adobe Firefly](https://firefly.adobe.com/) | Commercially safe generative fill in Adobe stack | Freemium | [Review](https://faceless.directory/directory/firefly) |
 | [Photoshop](https://www.adobe.com/products/photoshop.html) | Final color pop, cutouts & pro polish | Paid | [Review](https://faceless.directory/directory/photoshop) |
 | [Feed Thumbnail](https://feedthumbnail.com/youtube-thumbnail-size) | Free browser preview of how your thumbnail looks in real YouTube feeds | Free | — |
+| [FrameSprite](https://www.framesprite.com/) | AI 2D sprite animation & transparent sheet generator + free slicer & tilemap | Freemium | — |
 
 ---
 

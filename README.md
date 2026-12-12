@@ -189,6 +189,8 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [Munch](https://www.munchstudio.com/) | AI repurposing & trend-matched clips | Paid | — |
 | [Karaoke Captions](https://karaokecaptions.com/) | On-device word-by-word captions & SRT/VTT editor, no watermark | Freemium | — |
 | [Sekans](https://sekansmedia.com/) | Windows editor for long recordings: auto-removes silences, adds captions, keeps every cut editable on a timeline | Freemium (no watermark) | — |
+| [Shortsy Safe-Zone Checker](https://shortsyflow.com/tools/shorts-safe-zone-checker) | Browser-local 9:16 safe-zone preview for Shorts, Reels & TikTok | Free | — |
+| [ClipReap](https://freeaiclipper.com/) | Browser AI clipper for YouTube & Twitch VODs with full-frame Title Bar/Blur Fill 9:16 layouts & captions (no sign-up daily test) | Freemium / from $4.99 one-time | — |
 
 **Pro tip:** Start with CapCut or DaVinci Resolve; use **Clips Kitty** (local/free) or **Opus Clip** when repurposing long-form videos/streams into daily Shorts.
 

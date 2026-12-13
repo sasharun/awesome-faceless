@@ -191,6 +191,8 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [Sekans](https://sekansmedia.com/) | Windows editor for long recordings: auto-removes silences, adds captions, keeps every cut editable on a timeline | Freemium (no watermark) | — |
 | [Shortsy Safe-Zone Checker](https://shortsyflow.com/tools/shorts-safe-zone-checker) | Browser-local 9:16 safe-zone preview for Shorts, Reels & TikTok | Free | — |
 | [ClipReap](https://freeaiclipper.com/) | Browser AI clipper for YouTube & Twitch VODs with full-frame Title Bar/Blur Fill 9:16 layouts & captions (no sign-up daily test) | Freemium / from $4.99 one-time | — |
+| [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | MCP server: long videos → branded, captioned vertical shorts | Free (MIT) | — |
+| [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) | MCP server: TikTok/Instagram photo slideshows from AI-written slides | Free (MIT) | — |
 
 **Pro tip:** Start with CapCut or DaVinci Resolve; use **Clips Kitty** (local/free) or **Opus Clip** when repurposing long-form videos/streams into daily Shorts.
 
@@ -240,6 +242,7 @@ Always verify YouTube Content ID clearance before publishing monetized videos.
 | [Metricool](https://metricool.com/) | Multi-platform scheduling + analytics (YT / TikTok / IG) | Freemium | — |
 | [Buffer](https://buffer.com/) | Clean social scheduling for solo creators | Freemium | [Review](https://faceless.directory/directory/buffer) |
 | [Hootsuite](https://hootsuite.com/) | Team social management & approvals | Paid | [Review](https://faceless.directory/directory/hootsuite) |
+| [X MCP](https://github.com/CancelYourSaas/x-mcp) | MCP server: find X posts & reply opportunities, draft, schedule, post | Free (MIT) | — |
 
 **Pro tip:** Automate **after** 5–10 manual uploads prove CTR and AVD (average view duration). Automating a format that does not hold attention just burns API credits faster.
 
@@ -254,6 +257,8 @@ Always verify YouTube Content ID clearance before publishing monetized videos.
 | [VidIQ](https://vidiq.com/) | Competitor outlier tracking & keyword research | Freemium | [Review](https://faceless.directory/directory/vidiq) |
 | [Social Blade](https://socialblade.com/) | Public channel growth & subscriber estimates | Free | [Review](https://faceless.directory/directory/socialblade) |
 | [Google Trends](https://trends.google.com/trends/) | Search interest & YouTube topic demand check | Free | — |
+| [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) | MCP server: Search Console, GA4, crawling & AI-visibility checks | Free (MIT) | — |
+| [Publishr](https://github.com/CancelYourSaas/publishr-mcp) | MCP server: write, score & publish SEO articles from Claude | Free (MIT) | — |
 
 ---
 

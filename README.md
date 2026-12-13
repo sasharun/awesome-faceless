@@ -254,6 +254,7 @@ Always verify YouTube Content ID clearance before publishing monetized videos.
 | [VidIQ](https://vidiq.com/) | Competitor outlier tracking & keyword research | Freemium | [Review](https://faceless.directory/directory/vidiq) |
 | [Social Blade](https://socialblade.com/) | Public channel growth & subscriber estimates | Free | [Review](https://faceless.directory/directory/socialblade) |
 | [Google Trends](https://trends.google.com/trends/) | Search interest & YouTube topic demand check | Free | — |
+| [YToolkit](https://ytoolkit.app/) | Free channel analyzer, tag generator & creator tools, no signup | Free | — |
 
 ---
 

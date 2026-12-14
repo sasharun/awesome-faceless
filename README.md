@@ -164,6 +164,7 @@ Text/image-to-video models, character-consistent studios, avatars, and script-to
 | [Synthesia](https://synthesia.io/) | Structured presenter avatars for explainers & corporate training | Paid / free tier | [Review](https://faceless.directory/directory/synthesia) |
 | [D-ID](https://d-id.com/) | Photo → talking presenter avatar | Freemium | [Review](https://faceless.directory/directory/d-id) |
 | [Lumen5](https://lumen5.com/) | Blog-to-video for branded explainers | Freemium | [Review](https://faceless.directory/directory/lumen5) |
+| [KreatorFlow](https://kreatorflow.ai) | Script to video with reusable characters, voiceover, lip sync and captions | Freemium (free credits for images; video is paid) | — |
 
 > **Note:** OpenAI announced Sora's shutdown in March 2026; the Sora web/app closed on **Apr 26, 2026** and the Sora API on **Sep 24, 2026** ([OpenAI Help](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)). For high-motion B-roll and character consistency today, combine **Kling**, **Seedance (Dreamina)**, **Veo**, **Wan**, **Hailuo**, or **Runway**.
 

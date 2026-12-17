@@ -101,6 +101,7 @@ Tools for niche discovery, competitor teardown, scripts, titles, and hooks.
 | [Grok](https://grok.com/) | Fast ideation, real-time trend-aware drafts | Freemium | — |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/) | Pull timestamped transcripts of top niche videos for hook/structure research | Freemium | — |
 | [NicheCue](https://facelessyoutubeniches.com/) | Free dated topic library & script outlines for faceless B-roll/TTS channels | Free | — |
+| [SpokesX Free Video Tools](https://www.spokesx.com/tools) | Free script timer, 9:16 safe-zone & AI disclosure checklists (no signup) | Free | — |
 | [Jasper](https://jasper.ai/) | Marketing-oriented copy & brand voice | From $49/mo | [Review](https://faceless.directory/directory/jasper) |
 | [Copy.ai](https://copy.ai/) | Workflow templates for hooks and descriptions | Freemium | [Review](https://faceless.directory/directory/copyai) |
 | [Writesonic](https://writesonic.com/) | Writer with web-grounded research features | Freemium | [Review](https://faceless.directory/directory/writesonic) |

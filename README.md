@@ -160,6 +160,7 @@ Text/image-to-video models, character-consistent studios, avatars, and script-to
 | [InVideo AI](https://invideo.io/) | Idea/script → full faceless video with stock + generative clips | Freemium / paid | [Review](https://faceless.directory/directory/invideo) |
 | [Pictory](https://pictory.ai/) | Script or blog URL → narrated stock-footage video | Paid / trial | [Review](https://faceless.directory/directory/pictory) |
 | [Fliki](https://fliki.ai/) | Text-to-video + multilingual AI voices | Freemium | [Review](https://faceless.directory/directory/fliki) |
+| [FluxNote](https://fluxnote.io) | All-in-one faceless video studio: script to AI scenes, voiceover, captions, music & editing | Freemium / from $7/mo | — |
 | [HeyGen](https://heygen.com/) | AI avatars, voice cloning & 175+ language video translation | Freemium / paid | [Review](https://faceless.directory/directory/heygen) |
 | [Synthesia](https://synthesia.io/) | Structured presenter avatars for explainers & corporate training | Paid / free tier | [Review](https://faceless.directory/directory/synthesia) |
 | [D-ID](https://d-id.com/) | Photo → talking presenter avatar | Freemium | [Review](https://faceless.directory/directory/d-id) |

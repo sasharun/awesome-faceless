@@ -240,6 +240,7 @@ Always verify YouTube Content ID clearance before publishing monetized videos.
 | [Metricool](https://metricool.com/) | Multi-platform scheduling + analytics (YT / TikTok / IG) | Freemium | — |
 | [Buffer](https://buffer.com/) | Clean social scheduling for solo creators | Freemium | [Review](https://faceless.directory/directory/buffer) |
 | [Hootsuite](https://hootsuite.com/) | Team social management & approvals | Paid | [Review](https://faceless.directory/directory/hootsuite) |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | Freemium | - |
 
 **Pro tip:** Automate **after** 5–10 manual uploads prove CTR and AVD (average view duration). Automating a format that does not hold attention just burns API credits faster.
 

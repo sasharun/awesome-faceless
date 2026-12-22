@@ -285,6 +285,7 @@ Active GitHub projects that generate, edit, or clip faceless videos end-to-end (
 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | Coding agents (Claude Code / Codex / Cursor) edit timelines & render checked MP4s | ★570+, MIT, active |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | Containerized trending topics → script → TTS → FFmpeg Shorts | ★120+ |
 | [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop editor with a built-in MCP server so coding agents can cut and caption on an editable timeline | ★60+, MIT, preview releases |
+| [lsszz2100/kshorts-studio](https://github.com/lsszz2100/kshorts-studio) | One topic line → script, voice-over, scene images, keyword-highlighted subtitles & BGM → finished 9:16 Short; also Video→Shorts clipper & Auto-Pilot scheduled YouTube upload | ★76+, MIT, Windows desktop app (Electron + FFmpeg), free engines, no API keys |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | Ready-to-import n8n workflow templates for faceless YouTube | n8n, not updated since 2025 — check node versions |
 
 **Prompt & Agent Skill Libraries:**

@@ -104,6 +104,7 @@ Tools for niche discovery, competitor teardown, scripts, titles, and hooks.
 | [Jasper](https://jasper.ai/) | Marketing-oriented copy & brand voice | From $49/mo | [Review](https://faceless.directory/directory/jasper) |
 | [Copy.ai](https://copy.ai/) | Workflow templates for hooks and descriptions | Freemium | [Review](https://faceless.directory/directory/copyai) |
 | [Writesonic](https://writesonic.com/) | Writer with web-grounded research features | Freemium | [Review](https://faceless.directory/directory/writesonic) |
+| [YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Read a competitor video's top comments to find viewer questions and ideas | Free | — |
 
 **Pro tip:** Pull 5 winning competitor transcripts with GetYouTubeTranscript, study their pacing/retention beats, then draft original scripts in Claude.
 

@@ -255,6 +255,7 @@
 | [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio) | **Clips Kitty**: 로컬 무료 오픈소스 Opus Clip 대안 | ★850+, 활발 |
 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 코딩 에이전트가 타임라인 편집부터 MP4 렌더링까지 수행 | ★570+, MIT, 활발 |
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | 트렌드 수집 → 대본 → TTS → FFmpeg 쇼츠 (Docker) | ★120+ |
+| [lsszz2100/kshorts-studio](https://github.com/lsszz2100/kshorts-studio) | 주제 한 줄 → 대본·보이스오버·씬 이미지·키워드 강조 자막·BGM → 9:16 쇼츠 완성; 롱폼→쇼츠 클리퍼, Auto-Pilot 예약 업로드 | ★76+, MIT, Windows 데스크톱 앱(Electron + FFmpeg), 무료 엔진·API 키 불필요 |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | 페이슬리스 유튜브용 n8n 워크플로 템플릿 | n8n |
 
 **프롬프트 & 스킬 모음:**

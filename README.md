@@ -151,6 +151,7 @@ Text/image-to-video models, character-consistent studios, avatars, and script-to
 | [Alibaba Wan](https://wan.video/) | Wan 3.0 cloud & open-weight video generation; strong 1080p price-to-quality | Freemium / OSS | — |
 | [MiniMax Hailuo](https://hailuoai.video/) | Hailuo / H3 models; fast, cost-effective T2V & I2V with native audio | Freemium | — |
 | [Runway](https://runway.com/) | Gen-4 / Gen-4.5 video generation + pro camera/motion controls | From $12/mo | [Review](https://faceless.directory/directory/runway) |
+| [MakeAIVideo](https://makeaivideo.ai/) | Script-to-video with voiceover, scenes, captions and music; MCP server for Claude/ChatGPT and auto-posting to TikTok, YouTube Shorts and Instagram | 7-day free trial / from $14/mo | — |
 | [Luma Dream Machine](https://lumalabs.ai/) | Fast cinematic generations & keyframe transitions | Freemium | — |
 | [Higgsfield AI](https://higgsfield.ai/) | Character-consistent faceless animated episode & camera-control studio | Freemium / from $15/mo | — |
 | [Vidu](https://www.vidu.com/) | Reference-to-video with strong character consistency (popular for anime/comics) | Freemium | — |

@@ -133,6 +133,7 @@ Narration quality is the #1 retention lever for faceless channels.
 | [Kokoro-82M](https://github.com/hexgrad/kokoro) | 82M-param lightweight TTS, fast even on CPU, 54 voices across 8+ languages | Apache-2.0 |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Multilingual streaming TTS (10 languages) with 3-second zero-shot voice cloning | Apache-2.0 |
 | [IndexTTS](https://github.com/index-tts/index-tts) | Industrial-grade controllable zero-shot TTS (★25k+, strong Chinese & English) | Open source |
+| [FireVoice](https://github.com/fabwaseem/firevoice) | Desktop voice studio: local TTS, voice cloning, dubbing and SRT captions | MIT (some models non-commercial) |
 | [CosyVoice](https://github.com/QwenAudio/CosyVoice) | Multilingual expressive voice generation & cloning with emotion control (★24k+) | Apache-2.0 |
 
 > **Deprecated tools removed:** **Play.ht** permanently shut down on Dec 31, 2025 after Meta acquired PlayAI; **LOVO AI** filed Chapter 7 bankruptcy in May 2026. Migrate existing workflows to ElevenLabs, Fish Audio, MiniMax Audio, or Kokoro-82M / Qwen3-TTS.

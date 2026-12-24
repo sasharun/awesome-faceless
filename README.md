@@ -286,6 +286,7 @@ Active GitHub projects that generate, edit, or clip faceless videos end-to-end (
 | [Dark2C/Viral-Faceless-Shorts-Generator](https://github.com/Dark2C/Viral-Faceless-Shorts-Generator) | Containerized trending topics → script → TTS → FFmpeg Shorts | ★120+ |
 | [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) | Local-first desktop editor with a built-in MCP server so coding agents can cut and caption on an editable timeline | ★60+, MIT, preview releases |
 | [aruntemme/n8n-faceless-youtube](https://github.com/aruntemme/n8n-faceless-youtube) | Ready-to-import n8n workflow templates for faceless YouTube | n8n, not updated since 2025 — check node versions |
+| [lsszz2100/kshorts-studio](https://github.com/lsszz2100/kshorts-studio) | Topic line → script, Korean TTS voice-over, scene images, subtitles, BGM and a finished 9:16 short | ★76, MIT, Electron + FFmpeg (Windows) |
 
 **Prompt & Agent Skill Libraries:**
 - [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) — Curated Seedance 2.0/2.5 prompts and video workflows

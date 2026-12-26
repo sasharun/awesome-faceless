@@ -125,6 +125,7 @@ Narration quality is the #1 retention lever for faceless channels.
 | [WellSaid](https://www.wellsaid.io/) | Studio-grade corporate & explainer voices | Paid | [Review](https://faceless.directory/directory/wellsaid) |
 | [Speechify](https://speechify.com/) | Natural voices, speed control, dubbing | Freemium | [Review](https://faceless.directory/directory/speechify) |
 | [OpenAI TTS](https://developers.openai.com/api/docs/guides/text-to-speech) | Reliable API voices for automated pipelines | Pay-as-you-go | — |
+| [60db](https://60db.ai/) | Voiceovers, voice cloning and speech to text with an API | Freemium / from $6/mo | — |
 
 ### Open-Source & Local TTS ($0/mo)
 

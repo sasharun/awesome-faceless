@@ -191,6 +191,7 @@ NLE editors, word-by-word captioning, and long-to-Shorts clipping tools.
 | [Sekans](https://sekansmedia.com/) | Windows editor for long recordings: auto-removes silences, adds captions, keeps every cut editable on a timeline | Freemium (no watermark) | — |
 | [Shortsy Safe-Zone Checker](https://shortsyflow.com/tools/shorts-safe-zone-checker) | Browser-local 9:16 safe-zone preview for Shorts, Reels & TikTok | Free | — |
 | [ClipReap](https://freeaiclipper.com/) | Browser AI clipper for YouTube & Twitch VODs with full-frame Title Bar/Blur Fill 9:16 layouts & captions (no sign-up daily test) | Freemium / from $4.99 one-time | — |
+| [VidTidy](https://vidtidy.cn/) | Clean captions on your own footage, extract transcripts, enhance quality | Freemium (50 free credits) | — |
 
 **Pro tip:** Start with CapCut or DaVinci Resolve; use **Clips Kitty** (local/free) or **Opus Clip** when repurposing long-form videos/streams into daily Shorts.
 
